@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-28; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 90 de 100 URLs del sitemap indexadas · 10 sin indexar (3 rastreada sin indexar · 3 descubierta sin indexar · 2 desconocida · 2 sin datos).
+**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 90 de 100 URLs del sitemap indexadas · 10 sin indexar (3 rastreada sin indexar · 3 descubierta sin indexar · 2 desconocida · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 8 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -20,17 +20,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
 - [ ] https://www.clinicahispanaairline.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
 
-## Tanda 79 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026
-- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanaairline.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanaairline.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanaairline.com/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22
-- [ ] https://www.clinicahispanaairline.com/en/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22
-- [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-22
-- [ ] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-22
+## Tanda 79 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanaairline.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanaairline.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanaairline.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-11-27
+- [x] https://www.clinicahispanaairline.com/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/en/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-22
 
 ## Tanda 80
 
