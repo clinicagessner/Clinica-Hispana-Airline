@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 71 — cambios del 2026-11-22 (limpieza §9 (equipo médico, plazos, sin «barato»), 2.ª parte)  📨 ENVIADA 30/11/2026
 
+- [ ] https://www.clinicahispanaairline.com/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
+- [ ] https://www.clinicahispanaairline.com/en/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
 - [ ] https://www.clinicahispanaairline.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-22
 - [ ] https://www.clinicahispanaairline.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-22
 - [ ] https://www.clinicahispanaairline.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
