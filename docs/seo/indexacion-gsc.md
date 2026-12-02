@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 92 de 102 URLs del sitemap indexadas · 10 sin indexar (3 rastreada sin indexar · 3 desconocida · 2 descubierta sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 92 de 102 URLs del sitemap indexadas · 10 sin indexar (3 rastreada sin indexar · 3 desconocida · 2 descubierta sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 71 — cambios del 2026-11-22 (limpieza §9 (equipo médico, plazos, sin «barato»), 2.ª parte)  📨 ENVIADA 01/12/2026
+## Tanda 71 — cambios del 2026-11-22 (limpieza §9 (equipo médico, plazos, sin «barato»), 2.ª parte)  📨 ENVIADA 02/12/2026
 
 - [ ] https://www.clinicahispanaairline.com/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
 - [ ] https://www.clinicahispanaairline.com/en/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
