@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 71 — cambios del 2026-11-22 (limpieza §9 (equipo médico, plazos, sin «barato»), 2.ª parte)  📨 ENVIADA 03/12/2026
+## Tanda 71 — cambios del 2026-11-22 (limpieza §9 (equipo médico, plazos, sin «barato»), 2.ª parte)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinicahispanaairline.com/en/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinicahispanaairline.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-22
-- [ ] https://www.clinicahispanaairline.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-22
-- [ ] https://www.clinicahispanaairline.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
-- [ ] https://www.clinicahispanaairline.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanaairline.com/en/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanaairline.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
+- [x] https://www.clinicahispanaairline.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-22
 
 ## Tanda 80
 
