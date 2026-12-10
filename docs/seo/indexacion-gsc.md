@@ -13,6 +13,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
 <!-- /tandas:auto -->
 
+## Tanda 84 — cambios del 2026-12-10 (análisis diario: aviso de I-693 pausado y título de exámenes de sangre)  📨 ENVIADA 10/12/2026
+
+- [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/services/prueba-tuberculosis  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/en/services/prueba-tuberculosis  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/services/vacunas  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/en/services/vacunas  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10
+
 ## Tanda 82
 
 - [ ] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 18 impr.
@@ -29,6 +42,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 ## Tanda 83
 
 - [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/en/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10 (aviso I-693 pausado)
 
 ## Historial (tandas pedidas)
 
