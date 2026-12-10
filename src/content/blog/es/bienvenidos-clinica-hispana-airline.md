@@ -40,7 +40,7 @@ Las cuatro cosas que más nos piden:
 
 - **Condiciones crónicas.** Diabetes, presión alta y colesterol, con seguimiento cada 3 a 6 meses. Ver [control de condiciones crónicas](/services/condiciones-cronicas).
 - **Laboratorio.** Análisis de sangre, orina y heces, sin orden médica previa. Ver [exámenes y análisis de sangre](/services/examenes-sangre).
-- **Exámenes con formulario.** Inmigración I-693, DOT para licencia CDL, físicos escolares y deportivos, exámenes de trabajo.
+- **Exámenes con formulario.** Inmigración I-693 (temporalmente pausado hasta nuevo aviso), DOT para licencia CDL, físicos escolares y deportivos, exámenes de trabajo.
 - **Urgencias menores.** Gripe, infecciones de garganta y urinarias, heridas, dolores.
 
 Además, ginecología básica, ultrasonido, electrocardiograma, pruebas de ETS, vacunas de influenza y toxoide tetánico, y extracción de implantes subdérmicos. La lista completa está en [nuestros servicios](/services).
@@ -60,7 +60,7 @@ Esta parte importa tanto como la anterior:
 - **No atendemos partos.** Sí hacemos el seguimiento básico del embarazo y los controles que se resuelven en consulta; para el parto le orientamos la referencia.
 - **No somos sala de emergencias.** Dolor en el pecho, dificultad para respirar, debilidad en un lado del cuerpo o sangrado que no para: llame al 911 o vaya a emergencias. No venga aquí.
 - **No vendemos medicamentos con recetas de otros médicos.** Nuestra farmacia en la clínica vende solo lo que le receta nuestro equipo médico en su consulta.
-- **No asesoramos en temas legales de inmigración.** Hacemos el examen médico I-693; su caso lo lleva su abogado.
+- **No asesoramos en temas legales de inmigración.** Hacemos el examen médico I-693 (ahora temporalmente pausado hasta nuevo aviso); su caso lo lleva su abogado.
 
 ## Cómo encontrarnos
 

@@ -40,7 +40,7 @@ The four things people come for most:
 
 - **Chronic conditions.** Diabetes, high blood pressure and cholesterol, with follow-up every 3 to 6 months. See [chronic condition care](/services/condiciones-cronicas).
 - **Laboratory.** Blood, urine and stool testing, with no prior doctor's order. See [blood tests and lab work](/services/examenes-sangre).
-- **Exams with a form attached.** I-693 immigration, DOT physicals for a CDL, school and sports physicals, employment exams.
+- **Exams with a form attached.** I-693 immigration (temporarily paused until further notice), DOT physicals for a CDL, school and sports physicals, employment exams.
 - **Minor urgent care.** Flu, throat and urinary infections, wounds, aches.
 
 Beyond that: basic gynecology, ultrasound, EKG, STD testing, flu and tetanus vaccines, and subdermal implant removal. The full list is under [our services](/services).
@@ -60,7 +60,7 @@ This part matters as much as the last one:
 - **We do not attend deliveries.** We do provide basic pregnancy follow-up and the checks that can be handled in a clinic visit; for the delivery we help direct the referral.
 - **We are not an emergency room.** Chest pain, trouble breathing, weakness on one side of the body, or bleeding that will not stop: call 911 or go to an ER. Do not come here.
 - **We do not sell medicines on other doctors' prescriptions.** Our on-site pharmacy only sells what our medical team prescribes during your visit.
-- **We do not give immigration legal advice.** We perform the I-693 medical exam; your case belongs with your attorney.
+- **We do not give immigration legal advice.** We perform the I-693 medical exam (currently paused until further notice); your case belongs with your attorney.
 
 ## How to find us
 
