@@ -3,6 +3,9 @@ export interface Service {
   slug: string;
   title: string;
   titleEn?: string;
+  /** Título solo para Google (<title>), si debe ser distinto del H1. */
+  metaTitle?: string;
+  metaTitleEn?: string;
   shortTitle: string;
   description: string;
   descriptionEn?: string;

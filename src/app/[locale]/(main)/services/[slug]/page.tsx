@@ -105,7 +105,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const localePath = locale === "en" ? "/en" : "";
 
   const url = `${SITE_CONFIG.baseUrl}${localePath}/services/${slug}`;
-  const title = seoTitle(service.title);
+  const metaTitle = locale === "en" ? rawService.metaTitleEn : rawService.metaTitle;
+  const title = seoTitle(metaTitle ?? service.title);
   const description = seoDescription(service.description);
 
   return {
