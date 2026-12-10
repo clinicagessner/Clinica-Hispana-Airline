@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
 <!-- /tandas:auto -->
 
-## Tanda 84 — cambios del 2026-12-10 (análisis diario: aviso de I-693 pausado y título de exámenes de sangre)  📨 ENVIADA 10/12/2026
+## Tanda 84 — cambios del 2026-12-10 (análisis diario: aviso de I-693 pausado y título de exámenes de sangre)  📨 ENVIADA 10/12/2026  ✅ PEDIDA 10/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/services/prueba-tuberculosis  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/en/services/prueba-tuberculosis  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/services/vacunas  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/en/services/vacunas  — cambiada 2026-12-10
-- [ ] https://www.clinicahispanaairline.com/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/services/prueba-tuberculosis  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/en/services/prueba-tuberculosis  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/services/vacunas  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/en/services/vacunas  — cambiada 2026-12-10
+- [x] https://www.clinicahispanaairline.com/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10
 
 ## Tanda 82
 
