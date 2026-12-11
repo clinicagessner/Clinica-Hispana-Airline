@@ -9,6 +9,7 @@ export interface LocalizedPromotion {
   image: string;
   alt: string;
   highlighted: boolean;
+  whatsappText: string | null;
 }
 
 /**
@@ -19,7 +20,11 @@ export interface LocalizedPromotion {
 export function getLocalizedPromotions(locale: string): LocalizedPromotion[] {
   const en = locale === "en";
 
+  // Las promos con fecha de fin dejan de salir al día siguiente (hora de Houston), en el próximo build.
+  const hoy = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+
   return [...PROMOTIONS]
+    .filter((p) => !p.validUntil || p.validUntil >= hoy)
     .sort((a, b) => a.order - b.order)
     .map((p) => ({
       slug: p.slug,
@@ -30,6 +35,7 @@ export function getLocalizedPromotions(locale: string): LocalizedPromotion[] {
       image: p.image,
       alt: en ? p.altEn : p.alt,
       highlighted: p.highlighted ?? false,
+      whatsappText: p.whatsappText ?? null,
     }));
 }
 
@@ -44,10 +50,12 @@ export interface PromotionLabels {
   openAria: string;
   viewPromotion: string;
   viewDetail: string;
+  ctaWhatsapp: string;
 }
 
 export interface PromotionContact {
   phone: string;
   phoneFormatted: string;
   googleMapsUrl: string;
+  whatsapp: string;
 }

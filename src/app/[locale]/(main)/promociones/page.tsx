@@ -80,12 +80,14 @@ export default async function PromotionsPage({ params }: Props) {
     openAria: t("openAria"),
     viewPromotion: t("viewPromotion"),
     viewDetail: t("viewDetail"),
+    ctaWhatsapp: t("ctaWhatsapp"),
   };
 
   const contact = {
     phone: CONTACT_INFO.phone,
     phoneFormatted: CONTACT_INFO.phoneFormatted,
     googleMapsUrl: CONTACT_INFO.googleMapsUrl,
+    whatsapp: CONTACT_INFO.whatsapp,
   };
 
   const faqs = [

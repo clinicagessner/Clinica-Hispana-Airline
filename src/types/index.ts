@@ -40,6 +40,10 @@ export interface Promotion {
   altEn: string;
   highlighted?: boolean;
   order: number;
+  /** Último día de la promo (AAAA-MM-DD, hora de Houston). Pasado ese día deja de mostrarse en el próximo build. */
+  validUntil?: string;
+  /** Texto con el que se abre el WhatsApp de la clínica (botón del diálogo). */
+  whatsappText?: string;
 }
 
 export interface ContactInfo {

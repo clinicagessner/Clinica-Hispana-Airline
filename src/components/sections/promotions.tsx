@@ -25,6 +25,7 @@ export async function Promotions() {
     openAria: t("openAria"),
     viewPromotion: t("viewPromotion"),
     viewDetail: t("viewDetail"),
+    ctaWhatsapp: t("ctaWhatsapp"),
     prev: t("prev"),
     next: t("next"),
     swipeHint: t("swipeHint"),
@@ -34,6 +35,7 @@ export async function Promotions() {
     phone: CONTACT_INFO.phone,
     phoneFormatted: CONTACT_INFO.phoneFormatted,
     googleMapsUrl: CONTACT_INFO.googleMapsUrl,
+    whatsapp: CONTACT_INFO.whatsapp,
   };
 
   return (
