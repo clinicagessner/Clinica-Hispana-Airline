@@ -13,12 +13,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
 <!-- /tandas:auto -->
 
-## Tanda 85 — cambios del 2026-12-10 (promo chequeos en familia)
+## Tanda 85 — cambios del 2026-12-10 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-10
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-10
 - [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-10
 - [ ] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanaairline.com/en/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10 (aviso I-693 pausado)
 
 ## Tanda 84 — cambios del 2026-12-10 (análisis diario: aviso de I-693 pausado y título de exámenes de sangre)  📨 ENVIADA 10/12/2026  ✅ PEDIDA 10/12/2026
 
@@ -49,7 +50,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 ## Tanda 83
 
 - [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10 (aviso I-693 pausado)
 
 ## Historial (tandas pedidas)
 
