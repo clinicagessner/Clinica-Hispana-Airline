@@ -6,18 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-10: antiguos (2026-12-10): --sin-fetch):** 96 de 104 URLs del sitemap indexadas · 8 sin indexar (3 rastreada sin indexar · 3 desconocida · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-10: antiguos (2026-12-10): --sin-fetch):** 96 de 104 URLs del sitemap indexadas · 8 sin indexar (3 rastreada sin indexar · 3 desconocida · 2 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 86  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
-
-- [x] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-10 · rastreada 2026-12-08 · indexada · 360 impr.
-
-## Tanda 88
+## Tanda 87
 
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 4 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 2 impr.
@@ -28,10 +24,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/examen-dot  — cambiada 2026-11-23 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-11-26 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-
-## Tanda 87
-
 - [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · desconocida · pedida 2026-11-06 · 0 impr.
+
+## Tanda 88
+
 - [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-09-21 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-11-06 · 0 impr.
@@ -290,3 +286,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-10
 - [x] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-10
 - [x] https://www.clinicahispanaairline.com/en/blog/bienvenidos-clinica-hispana-airline  — cambiada 2026-12-10 (aviso I-693 pausado)
+
+## Tanda 86  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+
+- [x] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-10 · rastreada 2026-12-08 · indexada · 360 impr.
