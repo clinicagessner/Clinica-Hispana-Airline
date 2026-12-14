@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-10: antiguos (2026-12-10): --sin-fetch):** 96 de 104 URLs del sitemap indexadas · 8 sin indexar (3 rastreada sin indexar · 3 desconocida · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-14; URL Inspection API, datos de hoy 2026-12-14):** 95 de 104 URLs del sitemap indexadas · 9 sin indexar (4 descubierta sin indexar · 3 rastreada sin indexar · 1 otra · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -15,22 +15,22 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 87
 
-- [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 4 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 2 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 1 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/curacion-heridas  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 19 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/anticonceptivos  — cambiada 2026-09-21 · ? · 10 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/curacion-heridas  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 5 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 4 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 3 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/suturas-heridas  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/examen-dot  — cambiada 2026-11-23 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/services/examen-dot  — cambiada 2026-11-23 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
+- [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-11-23 · desconocida · pedida 2026-11-26 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · desconocida · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 
 ## Tanda 88
 
 - [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-09-21 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 
 ## Historial (tandas pedidas)
 
