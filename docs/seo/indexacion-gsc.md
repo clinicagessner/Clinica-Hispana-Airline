@@ -13,15 +13,20 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 93 — cambios del 2026-12-17 (devueltas por error de GSC el 16/12)  📨 ENVIADA 17/12/2026
+## Tanda 93 — cambios del 2026-12-17 (devueltas por error de GSC el 16/12)  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
-- [ ] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
+- [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
+- [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
 
 ## Tanda 96 — cambios del 2026-12-17 (franja de salud digestiva en la home (anuncio de Meta Gastritis))
 
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-17
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-17
+
+## Tanda 99 — cambios del 2026-12-19 (devueltas por error de GSC el 18/12)
+
+- [ ] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
+- [ ] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
 
 ## Tanda 97
 
