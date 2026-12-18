@@ -23,10 +23,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-17
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-17
 
-## Tanda 99 — cambios del 2026-12-19 (devueltas por error de GSC el 18/12)
+## Tanda 99 — cambios del 2026-12-19 (devueltas por error de GSC el 18/12)  ✅ PEDIDA 18/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
-- [ ] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
+- [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
+- [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
 
 ## Tanda 97
 
