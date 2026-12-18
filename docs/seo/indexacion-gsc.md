@@ -6,11 +6,11 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-17; URL Inspection API, datos ANTIGUOS del 2026-09-30: antiguos (2026-09-30): --sin-fetch):** 77 de 106 URLs del sitemap indexadas · 29 sin indexar (22 sin datos · 3 rastreada sin indexar · 3 descubierta sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-18; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 95 de 106 URLs del sitemap indexadas · 11 sin indexar (4 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos · 1 otra · 1 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 16 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 23 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-21).
+1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
 ## Tanda 93 — cambios del 2026-12-17 (devueltas por error de GSC el 16/12)  📨 ENVIADA 17/12/2026
@@ -25,54 +25,22 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 97
 
-- [ ] https://www.clinicahispanaairline.com/en/services/alergias  — cambiada 2026-09-21 · rastreada 2026-08-17 · indexada · 107 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-09-20 · rastreada 2026-08-23 · indexada · 80 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/ultrasonido  — cambiada 2026-09-20 · rastreada 2026-08-25 · indexada · 67 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/drenaje-abscesos  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 65 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/prueba-strep  — cambiada 2026-09-21 · rastreada 2026-08-18 · indexada · 36 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 32 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 28 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 28 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 16 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/curacion-heridas  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 16 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 19 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/anticonceptivos  — cambiada 2026-09-21 · ? · 10 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/curacion-heridas  — cambiada 2026-09-21 · rastreada 2026-09-06 · indexada · 5 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 4 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 3 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/suturas-heridas  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/services/examen-dot  — cambiada 2026-11-23 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
+- [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-11-23 · desconocida · pedida 2026-11-26 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 
 ## Tanda 98
 
-- [ ] https://www.clinicahispanaairline.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-09-21 · rastreada 2026-08-24 · indexada · 14 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-21 · rastreada 2026-07-03 · indexada · 14 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-heces  — cambiada 2026-09-21 · rastreada 2026-08-18 · indexada · 14 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 6 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/suturas-heridas  — cambiada 2026-09-21 · rastreada 2026-08-21 · indexada · 1 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/vacuna-gripe-otono-quien-cuando-dudas  — cambiada 2026-10-05 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 20 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/colesterol-ldl-hdl-trigliceridos-analisis  — cambiada 2026-11-23 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-11-23 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/examen-fisico-escolar-deportivo-que-llevar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-02 · 0 impr.
-
-## Tanda 99
-
-- [ ] https://www.clinicahispanaairline.com/blog/herida-infectada-pus-enrojecimiento-cuando-revisar  — cambiada 2026-11-09 · sin datos de inspección · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/metodos-anticonceptivos-como-elegir  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/problemas-ereccion-senal-diabetes-presion-corazon  — cambiada 2026-11-23 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/blog/vacuna-gripe-otono-quien-cuando-dudas  — cambiada 2026-10-05 · sin datos de inspección · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-11-22 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 1 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/colesterol-ldl-hdl-trigliceridos-analisis  — cambiada 2026-10-26 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
-
-## Tanda 100
-
-- [ ] https://www.clinicahispanaairline.com/en/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-10-19 · sin datos de inspección · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/examen-fisico-escolar-deportivo-que-llevar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-02 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/herida-infectada-pus-enrojecimiento-cuando-revisar  — cambiada 2026-11-09 · sin datos de inspección · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/metodos-anticonceptivos-como-elegir  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/problemas-ereccion-senal-diabetes-presion-corazon  — cambiada 2026-11-23 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/blog/senales-azucar-alta-sed-orinar-cansancio-vista-borrosa  — cambiada 2026-11-30 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-09-21 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · rastreada 2026-04-09 · rastreada sin indexar · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 
 ## Historial (tandas pedidas)
 
