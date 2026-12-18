@@ -10,25 +10,15 @@ Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairl
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
+3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 93 — cambios del 2026-12-17 (devueltas por error de GSC el 16/12)  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
-
-- [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
-- [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
-
-## Tanda 96 — cambios del 2026-12-17 (franja de salud digestiva en la home (anuncio de Meta Gastritis))
+## Tanda 96 — cambios del 2026-12-17 (franja de salud digestiva en la home (anuncio de Meta Gastritis))  📨 ENVIADA 18/12/2026
 
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-17
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-17
 
-## Tanda 99 — cambios del 2026-12-19 (devueltas por error de GSC el 18/12)  ✅ PEDIDA 18/12/2026
-
-- [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
-- [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
-
-## Tanda 97
+## Tanda 100
 
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 19 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/anticonceptivos  — cambiada 2026-09-21 · ? · 10 impr.
@@ -41,7 +31,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 
-## Tanda 98
+## Tanda 101
 
 - [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-09-21 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
@@ -315,3 +305,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-15
 - [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-15
+
+## Tanda 93 — cambios del 2026-12-17 (devueltas por error de GSC el 16/12)  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
+
+- [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
+- [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-17
+
+## Tanda 99 — cambios del 2026-12-19 (devueltas por error de GSC el 18/12)  ✅ PEDIDA 18/12/2026
+
+- [x] https://www.clinicahispanaairline.com/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
+- [x] https://www.clinicahispanaairline.com/en/blog/virus-estomacal-vomito-diarrea-adultos-deshidratacion  — cambiada 2026-12-19
