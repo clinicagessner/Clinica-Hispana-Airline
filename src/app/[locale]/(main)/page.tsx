@@ -1,6 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/sections/hero";
 import { Services } from "@/components/sections/services";
+import { DigestiveSymptoms } from "@/components/sections/digestive-symptoms";
 import { Promotions } from "@/components/sections/promotions";
 import { ChronicCare } from "@/components/sections/chronic-care";
 import { Testimonials } from "@/components/sections/testimonials";
@@ -22,6 +23,7 @@ export default async function HomePage({ params }: Props) {
     <>
       <JsonLdMedicalClinic variant="full" />
       <Hero />
+      <DigestiveSymptoms />
       <Promotions />
       <Services />
       <ChronicCare />

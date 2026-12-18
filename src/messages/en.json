@@ -290,5 +290,11 @@
     "reviewedBy": "Content reviewed by the medical team at {name}. It does not replace a consultation.",
     "published": "Published",
     "lastReviewed": "Last reviewed:"
+  },
+  "digestive": {
+    "eyebrow": "Digestive health",
+    "title": "Unexplained weight loss, bleeding during bowel movements, or belly pain that won't go away?",
+    "text": "These are signs worth checking soon. We see you without an appointment or insurance, at affordable prices, and if needed, the stool test or abdominal ultrasound is done right here.",
+    "ctaMore": "See stool test"
   }
 }

@@ -290,5 +290,11 @@
     "reviewedBy": "Contenido revisado por el equipo médico de {name}. No sustituye una consulta.",
     "published": "Publicado el",
     "lastReviewed": "Última revisión:"
+  },
+  "digestive": {
+    "eyebrow": "Salud digestiva",
+    "title": "¿Pérdida de peso sin explicación, sangrado al evacuar o un dolor de barriga que no se quita?",
+    "text": "Son señales que conviene revisar pronto. Le atendemos sin cita y sin seguro, a precios accesibles, y si hace falta, el examen de heces o el ultrasonido abdominal se hacen aquí mismo.",
+    "ctaMore": "Ver examen de heces"
   }
 }
