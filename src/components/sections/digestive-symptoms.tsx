@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, Stethoscope } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/routing";
 
@@ -13,27 +13,26 @@ export async function DigestiveSymptoms() {
   return (
     <section
       id="salud-digestiva"
-      className="scroll-mt-24 bg-red-bg py-10 md:py-14"
+      className="scroll-mt-24 bg-white py-12 md:py-16"
       aria-labelledby="digestive-heading"
     >
       <div className="container mx-auto px-4">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="inline-flex items-center gap-2 rounded-full bg-red-primary/10 px-4 py-1.5 text-sm font-bold uppercase tracking-wide text-red-primary">
-            <Stethoscope className="size-4" aria-hidden="true" />
+          <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-red-primary">
             {t("eyebrow")}
-          </span>
+          </p>
           <h2
             id="digestive-heading"
-            className="mt-4 text-2xl md:text-3xl lg:text-4xl font-heading font-bold text-slate-dark text-balance"
+            className="mb-4 font-heading text-3xl font-bold text-slate-dark text-balance md:text-4xl lg:text-5xl"
           >
             {t("title")}
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed">
+          <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
             {t("text")}
           </p>
 
-          <div className="mt-7 flex justify-center">
-            <Button asChild variant="outline" size="lg">
+          <div className="mt-8 flex justify-center">
+            <Button asChild size="lg" variant="outline" className="gap-2">
               <Link href="/services/examen-heces">
                 {t("ctaMore")}
                 <ArrowRight className="size-5" aria-hidden="true" />
