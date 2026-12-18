@@ -17,7 +17,7 @@ export async function DigestiveSymptoms() {
       aria-labelledby="digestive-heading"
     >
       <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-3xl text-center">
+        <div className="mx-auto max-w-4xl text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-red-primary">
             {t("eyebrow")}
           </p>
