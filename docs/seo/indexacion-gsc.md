@@ -13,10 +13,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 96 — cambios del 2026-12-17 (franja de salud digestiva en la home (anuncio de Meta Gastritis))  📨 ENVIADA 20/12/2026
+## Tanda 102 — cambios del 2026-12-21 (devueltas por error de GSC el 20/12)
 
-- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-17
-- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-17
+- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-21
+- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-21
+
+## Tanda 96 — cambios del 2026-12-17 (franja de salud digestiva en la home (anuncio de Meta Gastritis))  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
+
+- [x] https://www.clinicahispanaairline.com/  — cambiada 2026-12-17
+- [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-17
 
 ## Tanda 100
 
