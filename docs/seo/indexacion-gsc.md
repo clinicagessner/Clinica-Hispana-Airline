@@ -6,19 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-21; URL Inspection API, datos de hoy 2026-12-21):** 98 de 106 URLs del sitemap indexadas · 8 sin indexar (4 descubierta sin indexar · 3 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 98 de 108 URLs del sitemap indexadas · 10 sin indexar (4 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
+3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 105 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
-
-- [x] https://www.clinicahispanaairline.com/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
-- [x] https://www.clinicahispanaairline.com/en/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
-
-## Tanda 103
+## Tanda 106
 
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 19 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 5 impr.
@@ -31,7 +26,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · desconocida · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 
-## Tanda 104
+## Tanda 107
 
 - [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-09-21 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
@@ -324,3 +319,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [x] https://www.clinicahispanaairline.com/  — cambiada 2026-12-21
 - [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-21
+
+## Tanda 105 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
+
+- [x] https://www.clinicahispanaairline.com/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
+- [x] https://www.clinicahispanaairline.com/en/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
