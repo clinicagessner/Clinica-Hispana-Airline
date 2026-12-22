@@ -13,10 +13,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 105 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026
+## Tanda 105 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
-- [ ] https://www.clinicahispanaairline.com/en/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
+- [x] https://www.clinicahispanaairline.com/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
+- [x] https://www.clinicahispanaairline.com/en/blog/tiroides-acelerada-hipertiroidismo-palpitaciones-tsh-t4  — cambiada 2026-12-21
 
 ## Tanda 103
 
