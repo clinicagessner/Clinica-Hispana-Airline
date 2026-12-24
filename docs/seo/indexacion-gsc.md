@@ -20,7 +20,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-25
 
-## Tanda 106
+## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+
+- [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-24
+- [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-24
+
+## Tanda 110
 
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 19 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-09-21 · rastreada 2026-08-22 · indexada · 5 impr.
@@ -33,7 +44,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-09-21 · desconocida · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-11-23 · rastreada 2026-08-25 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 
-## Tanda 107
+## Tanda 111
 
 - [ ] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-09-21 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
