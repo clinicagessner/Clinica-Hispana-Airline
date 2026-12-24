@@ -1262,9 +1262,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Family Checkups: 2 for $179",
     price: "$179",
     blurb:
-      "Un buen año empieza contigo: 2 chequeos para 2 adultos por $179, cada uno con consulta y análisis de sangre y orina. También Mujer al Día por $149 y Hombre al Día por $99. Escríbenos «SALUD» por WhatsApp. Válido hasta el 15 de enero de 2027, para adultos y sujeto a disponibilidad.",
+      "Junto a Tidwell Rd le proponemos empezar el año con un chequeo compartido: dos adultos pagan $179 y cada uno recibe consulta, análisis de sangre y examen de orina. Si es solo para usted, elija Mujer al Día de $149 u Hombre al Día de $99. Escríbanos «SALUD» por WhatsApp. Oferta hasta el 15 de enero de 2027, exclusiva para adultos y sujeta a disponibilidad.",
     blurbEn:
-      "A good year starts with you: 2 checkups for 2 adults for $179, each with a consultation plus blood and urine tests. Also Women's Checkup for $149 and Men's Checkup for $99. Message us \"SALUD\" on WhatsApp. Valid through January 15, 2027, for adults and subject to availability.",
+      "Right by Tidwell Rd, start the year with a shared checkup: two adults pay $179 and each gets a visit, bloodwork and a urine test. If it's just you, choose Women's Checkup at $149 or Men's Checkup at $99. Message us \"SALUD\" on WhatsApp. Offer through January 15, 2027, for adults only and subject to availability.",
     includes: [
       "En familia, 2 adultos por $179: consulta y análisis de sangre y orina para cada uno",
       "Mujer al Día $149: consulta, análisis de sangre y orina; Papanicolaou si está indicado",
