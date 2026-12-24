@@ -15,6 +15,7 @@ import { seoTitle, seoDescription, buildSocial } from "@/lib/seo";
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
 import { I693_POST_SLUGS } from "@/lib/pausas";
 
+import { metaUnica } from "@/lib/meta-unica";
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
 };
@@ -30,7 +31,7 @@ export async function generateStaticParams() {
   );
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function metadataBase({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
   const post = getBlogPost(slug, locale);
 
@@ -337,4 +338,9 @@ function parseMarkdown(markdown: string, locale: string): string {
     .replace(/<\/table><br>/g, '</table><p>');
 
   return html;
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale, slug } = await props.params;
+  return metaUnica(await metadataBase(props), "blog", locale, slug);
 }
