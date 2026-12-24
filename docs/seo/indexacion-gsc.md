@@ -13,6 +13,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
+## Tanda 108 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-25
+
 ## Tanda 106
 
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-09-21 · rastreada 2026-09-19 · indexada · 19 impr.
