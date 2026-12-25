@@ -50,7 +50,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-25
 
-## Tanda 120
+## Tanda 127 — cambios del 2026-12-25 (texto propio en cada promoción)
+
+## Tanda 128
 
 - [ ] https://www.clinicahispanaairline.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-09-28 · indexada · pedida 2026-11-24 · 307 impr.
 - [ ] https://www.clinicahispanaairline.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-09-10 · indexada · pedida 2026-11-06 · 277 impr.
@@ -63,7 +65,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · pedida 2026-10-11 · 22 impr.
 - [ ] https://www.clinicahispanaairline.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-11-14 · 22 impr.
 
-## Tanda 121
+## Tanda 129
 
 - [ ] https://www.clinicahispanaairline.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-19 · indexada · pedida 2026-12-10 · 21 impr.
 - [ ] https://www.clinicahispanaairline.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-11-03 · 21 impr.
@@ -76,7 +78,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-08-19 · indexada · pedida 2026-10-13 · 191 impr.
 
-## Tanda 122
+## Tanda 130
 
 - [ ] https://www.clinicahispanaairline.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-08-21 · indexada · pedida 2026-12-10 · 161 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-08-17 · indexada · 107 impr.
@@ -89,7 +91,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-08-18 · indexada · 36 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · 32 impr.
 
-## Tanda 123
+## Tanda 131
 
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-08-21 · indexada · 28 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-08-21 · indexada · 28 impr.
@@ -102,7 +104,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-11-26 · 7 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-08-21 · indexada · pedida 2026-10-25 · 7 impr.
 
-## Tanda 124
+## Tanda 132
 
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · 6 impr.
 - [ ] https://www.clinicahispanaairline.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · 5 impr.
@@ -115,7 +117,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/blog/examen-fisico-escolar-deportivo-que-llevar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-02 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/blog/herida-infectada-pus-enrojecimiento-cuando-revisar  — cambiada 2026-11-09 · sin datos de inspección · pedida 2026-11-09 · 0 impr.
 
-## Tanda 125
+## Tanda 133
 
 - [ ] https://www.clinicahispanaairline.com/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-28 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/blog/metodos-anticonceptivos-como-elegir  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
@@ -128,7 +130,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/en/blog/examen-fisico-escolar-deportivo-que-llevar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-02 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/blog/herida-infectada-pus-enrojecimiento-cuando-revisar  — cambiada 2026-11-09 · sin datos de inspección · pedida 2026-11-09 · 0 impr.
 
-## Tanda 126
+## Tanda 134
 
 - [ ] https://www.clinicahispanaairline.com/en/blog/infecciones-urinarias-repetidas-causas-habitos  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-28 · 0 impr.
 - [ ] https://www.clinicahispanaairline.com/en/blog/metodos-anticonceptivos-como-elegir  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
