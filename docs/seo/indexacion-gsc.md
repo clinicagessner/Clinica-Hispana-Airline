@@ -50,8 +50,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-25
 
-## Tanda 127 — cambios del 2026-12-25 (texto propio en cada promoción)
-
 ## Tanda 128
 
 - [ ] https://www.clinicahispanaairline.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-09-28 · indexada · pedida 2026-11-24 · 307 impr.
