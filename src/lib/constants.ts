@@ -103,18 +103,18 @@ export const SERVICES: Service[] = [
       "chronic disease clinic houston"
     ],
     "features": [
-      "Laboratorio y seguimiento cada 3-6 meses",
       "Revisión de pies, riñón y corazón",
       "Ajuste de medicamentos según evolución",
       "Comparación con sus resultados previos",
-      "Sin cita, los 7 días de 9 AM a 9 PM"
+      "Sin cita, los 7 días de 9 AM a 9 PM",
+      "Laboratorio y seguimiento cada 3-6 meses"
     ],
     "featuresEn": [
-      "Lab work and follow-up every 3-6 months",
       "Foot, kidney and heart screening",
       "Medication adjusted to your progress",
       "Compared against your previous results",
-      "Walk-in, 7 days, 9 AM to 9 PM"
+      "Walk-in, 7 days, 9 AM to 9 PM",
+      "Lab work and follow-up every 3-6 months"
     ],
     "highlighted": true,
     "order": 1
@@ -145,16 +145,16 @@ export const SERVICES: Service[] = [
       "thyroid clinic houston"
     ],
     "features": [
-      "TSH, T4 libre y T3",
       "Ultrasonido si se palpa un nódulo",
-      "Ajuste de dosis con control periódico",
-      "Sin ayuno para la TSH"
+      "Sin ayuno para la TSH",
+      "TSH, T4 libre y T3",
+      "Ajuste de dosis con control periódico"
     ],
     "featuresEn": [
-      "TSH, free T4 and T3",
       "Ultrasound if a nodule is felt",
-      "Dose adjustment with periodic monitoring",
-      "No fasting needed for TSH"
+      "No fasting needed for TSH",
+      "TSH, free T4 and T3",
+      "Dose adjustment with periodic monitoring"
     ],
     "highlighted": false,
     "order": 2
@@ -185,16 +185,16 @@ export const SERVICES: Service[] = [
       "allergy clinic houston"
     ],
     "features": [
-      "Identificación del desencadenante",
       "Tratamiento para la temporada fuerte",
-      "Diferenciación entre alergia e infección",
-      "Atención sin cita previa"
+      "Atención sin cita previa",
+      "Identificación del desencadenante",
+      "Diferenciación entre alergia e infección"
     ],
     "featuresEn": [
-      "Trigger identification",
       "Treatment for the heavy season",
-      "Telling allergy from infection",
-      "Walk-in care"
+      "Walk-in care",
+      "Trigger identification",
+      "Telling allergy from infection"
     ],
     "highlighted": false,
     "order": 3
@@ -225,16 +225,16 @@ export const SERVICES: Service[] = [
       "respiratory illness houston"
     ],
     "features": [
-      "Prueba rápida de influenza A y B",
       "Prueba rápida de COVID-19",
-      "Resultado y tratamiento el mismo día",
-      "Exploración de garganta, oídos y pulmones"
+      "Exploración de garganta, oídos y pulmones",
+      "Prueba rápida de influenza A y B",
+      "Resultado y tratamiento el mismo día"
     ],
     "featuresEn": [
-      "Rapid influenza A and B test",
       "Rapid COVID-19 test",
-      "Result and treatment the same day",
-      "Throat, ear and lung examination"
+      "Throat, ear and lung examination",
+      "Rapid influenza A and B test",
+      "Result and treatment the same day"
     ],
     "highlighted": false,
     "order": 4
@@ -265,16 +265,16 @@ export const SERVICES: Service[] = [
       "kids physical houston"
     ],
     "features": [
-      "Formulario completado en la visita",
       "Revisión cardiaca y de historial familiar",
-      "Vacunas al día en la misma cita",
-      "Sin cita previa"
+      "Sin cita previa",
+      "Formulario completado en la visita",
+      "Vacunas al día en la misma cita"
     ],
     "featuresEn": [
-      "Form completed during the visit",
       "Cardiac and family history screening",
-      "Vaccines brought up to date same visit",
-      "Walk-in"
+      "Walk-in",
+      "Form completed during the visit",
+      "Vaccines brought up to date same visit"
     ],
     "highlighted": false,
     "order": 5
@@ -307,18 +307,18 @@ export const SERVICES: Service[] = [
       "vaginal infection treatment houston"
     ],
     "features": [
-      "Papanicolaou y prueba de VPH",
       "Cultivo vaginal para tratar con diagnóstico",
       "Tratamiento de infecciones",
       "Ultrasonido pélvico en la misma clínica",
-      "Examen pélvico y de seno, sin cita"
+      "Examen pélvico y de seno, sin cita",
+      "Papanicolaou y prueba de VPH"
     ],
     "featuresEn": [
-      "Pap smear and HPV testing",
       "Vaginal culture to treat with a diagnosis",
       "Treatment of infections",
       "Pelvic ultrasound in the same clinic",
-      "Pelvic and breast exam, walk-in"
+      "Pelvic and breast exam, walk-in",
+      "Pap smear and HPV testing"
     ],
     "highlighted": true,
     "order": 6
@@ -349,16 +349,16 @@ export const SERVICES: Service[] = [
       "pregnancy testing houston"
     ],
     "features": [
-      "Prueba de orina y de sangre",
       "Confirmación por ultrasonido si la desea",
-      "Confidencial y sin cita",
-      "Orientación sobre los siguientes pasos"
+      "Orientación sobre los siguientes pasos",
+      "Prueba de orina y de sangre",
+      "Confidencial y sin cita"
     ],
     "featuresEn": [
-      "Urine and blood testing",
       "Ultrasound confirmation if you want it",
-      "Confidential and walk-in",
-      "Guidance on next steps"
+      "Guidance on next steps",
+      "Urine and blood testing",
+      "Confidential and walk-in"
     ],
     "highlighted": false,
     "order": 7
@@ -389,16 +389,16 @@ export const SERVICES: Service[] = [
       "birth control pills houston"
     ],
     "features": [
-      "Pastillas e inyección",
       "Valoración previa de riesgos",
-      "Cambio de método si no le funciona",
-      "Extracción de implantes"
+      "Extracción de implantes",
+      "Pastillas e inyección",
+      "Cambio de método si no le funciona"
     ],
     "featuresEn": [
-      "Pills and injection",
       "Prior risk assessment",
-      "Method changed if it is not working",
-      "Implant removal"
+      "Implant removal",
+      "Pills and injection",
+      "Method changed if it is not working"
     ],
     "highlighted": false,
     "order": 8
@@ -429,16 +429,16 @@ export const SERVICES: Service[] = [
       "birth control implant removal houston"
     ],
     "features": [
-      "Anestesia local, pocos minutos",
       "En una sola visita",
-      "Se puede iniciar otro método el mismo día",
-      "Referencia si el implante no se localiza"
+      "Referencia si el implante no se localiza",
+      "Anestesia local, pocos minutos",
+      "Se puede iniciar otro método el mismo día"
     ],
     "featuresEn": [
-      "Local anesthesia, a few minutes",
       "Single visit",
-      "Another method can start the same day",
-      "Referral if the implant cannot be located"
+      "Referral if the implant cannot be located",
+      "Local anesthesia, a few minutes",
+      "Another method can start the same day"
     ],
     "highlighted": false,
     "order": 9
@@ -469,18 +469,18 @@ export const SERVICES: Service[] = [
       "prostate exam houston"
     ],
     "features": [
-      "Antígeno prostático (PSA)",
       "Valoración de síntomas urinarios",
       "Chequeo general con laboratorio",
       "Niveles hormonales cuando se justifican",
-      "Ardor al orinar e infección urinaria, el mismo día"
+      "Ardor al orinar e infección urinaria, el mismo día",
+      "Antígeno prostático (PSA)"
     ],
     "featuresEn": [
-      "Prostate-specific antigen (PSA)",
       "Urinary symptom assessment",
       "General checkup with lab work",
       "Hormone levels when warranted",
-      "Burning urination and UTI, same day"
+      "Burning urination and UTI, same day",
+      "Prostate-specific antigen (PSA)"
     ],
     "highlighted": true,
     "order": 10
@@ -513,16 +513,16 @@ export const SERVICES: Service[] = [
       "clinical lab houston"
     ],
     "features": [
-      "Sin orden médica previa",
       "Glucosa, A1C, lípidos y tiroides",
-      "Comparación con sus análisis anteriores",
-      "Resultados explicados en español"
+      "Resultados explicados en español",
+      "Sin orden médica previa",
+      "Comparación con sus análisis anteriores"
     ],
     "featuresEn": [
-      "No prior doctor's order needed",
       "Glucose, A1C, lipids and thyroid",
-      "Compared against your previous results",
-      "Results explained in your language"
+      "Results explained in your language",
+      "No prior doctor's order needed",
+      "Compared against your previous results"
     ],
     "highlighted": true,
     "order": 11
@@ -553,16 +553,16 @@ export const SERVICES: Service[] = [
       "uti doctor houston"
     ],
     "features": [
-      "Examen de orina para tratar con diagnóstico",
       "Atención sin cita previa",
-      "Estudio de las infecciones que se repiten",
-      "Señales de alarma explicadas"
+      "Señales de alarma explicadas",
+      "Examen de orina para tratar con diagnóstico",
+      "Estudio de las infecciones que se repiten"
     ],
     "featuresEn": [
-      "Urinalysis to treat with a diagnosis",
       "Walk-in care",
-      "Workup for recurring infections",
-      "Warning signs explained"
+      "Warning signs explained",
+      "Urinalysis to treat with a diagnosis",
+      "Workup for recurring infections"
     ],
     "highlighted": false,
     "order": 12
@@ -593,16 +593,16 @@ export const SERVICES: Service[] = [
       "stool lab houston"
     ],
     "features": [
-      "Parásitos, huevos y bacterias",
       "Detección de sangre oculta",
-      "Instrucciones claras de recogida",
-      "Muy útil en niños"
+      "Muy útil en niños",
+      "Parásitos, huevos y bacterias",
+      "Instrucciones claras de recogida"
     ],
     "featuresEn": [
-      "Parasites, eggs and bacteria",
       "Occult blood detection",
-      "Clear collection instructions",
-      "Especially useful in children"
+      "Especially useful in children",
+      "Parasites, eggs and bacteria",
+      "Clear collection instructions"
     ],
     "highlighted": false,
     "order": 13
@@ -633,16 +633,16 @@ export const SERVICES: Service[] = [
       "strep throat doctor houston"
     ],
     "features": [
-      "Resultado y tratamiento el mismo día",
       "Distingue viral de bacteriano",
-      "Hisopo rápido, sin preparación",
-      "Frecuente en edad escolar"
+      "Frecuente en edad escolar",
+      "Resultado y tratamiento el mismo día",
+      "Hisopo rápido, sin preparación"
     ],
     "featuresEn": [
-      "Result and treatment the same day",
       "Tells viral from bacterial",
-      "Quick swab, no preparation",
-      "Common at school age"
+      "Common at school age",
+      "Result and treatment the same day",
+      "Quick swab, no preparation"
     ],
     "highlighted": false,
     "order": 14
@@ -673,16 +673,16 @@ export const SERVICES: Service[] = [
       "tb skin test houston"
     ],
     "features": [
-      "Prueba cutánea (PPD) y de sangre (IGRA)",
       "Lectura por personal médico",
-      "Alternativa para vacunados con BCG",
-      "Válida para trabajo, escuela e inmigración"
+      "Válida para trabajo, escuela e inmigración",
+      "Prueba cutánea (PPD) y de sangre (IGRA)",
+      "Alternativa para vacunados con BCG"
     ],
     "featuresEn": [
-      "Skin test (PPD) and blood test (IGRA)",
       "Read by medical staff",
-      "Alternative for those vaccinated with BCG",
-      "Valid for work, school and immigration"
+      "Valid for work, school and immigration",
+      "Skin test (PPD) and blood test (IGRA)",
+      "Alternative for those vaccinated with BCG"
     ],
     "highlighted": false,
     "order": 15
@@ -713,16 +713,16 @@ export const SERVICES: Service[] = [
       "sti testing houston"
     ],
     "features": [
-      "Confidencial y sin cita",
       "VIH, sífilis, clamidia y gonorrea",
-      "Orientación sobre el periodo de ventana",
-      "Tratamiento de lo tratable aquí"
+      "Tratamiento de lo tratable aquí",
+      "Confidencial y sin cita",
+      "Orientación sobre el periodo de ventana"
     ],
     "featuresEn": [
-      "Confidential and walk-in",
       "HIV, syphilis, chlamydia and gonorrhea",
-      "Guidance on window periods",
-      "Treatment of what can be treated here"
+      "Treatment of what can be treated here",
+      "Confidential and walk-in",
+      "Guidance on window periods"
     ],
     "highlighted": false,
     "order": 16
@@ -753,16 +753,16 @@ export const SERVICES: Service[] = [
       "drug screening houston"
     ],
     "features": [
-      "Para empleo y trámites",
       "Identificación con foto obligatoria",
-      "Alcohol y panel de drogas por separado",
-      "Documentación para su trámite"
+      "Documentación para su trámite",
+      "Para empleo y trámites",
+      "Alcohol y panel de drogas por separado"
     ],
     "featuresEn": [
-      "For employment and filings",
       "Photo ID required",
-      "Alcohol and drug panel are separate",
-      "Documentation for your filing"
+      "Documentation for your filing",
+      "For employment and filings",
+      "Alcohol and drug panel are separate"
     ],
     "highlighted": false,
     "order": 17
@@ -794,16 +794,16 @@ export const SERVICES: Service[] = [
       "ecg houston spanish"
     ],
     "features": [
-      "Trazo de 12 derivaciones",
       "Sin dolor y sin corriente",
-      "Resultado explicado en el momento",
-      "Útil para exámenes de trabajo"
+      "Útil para exámenes de trabajo",
+      "Trazo de 12 derivaciones",
+      "Resultado explicado en el momento"
     ],
     "featuresEn": [
-      "12-lead tracing",
       "Painless, no current sent",
-      "Result explained on the spot",
-      "Valid for employment exams"
+      "Valid for employment exams",
+      "12-lead tracing",
+      "Result explained on the spot"
     ],
     "highlighted": false,
     "order": 18
@@ -836,16 +836,16 @@ export const SERVICES: Service[] = [
       "abdominal ultrasound houston"
     ],
     "features": [
-      "Ultrasonido de embarazo y ecosonograma",
       "Pélvico, abdominal y de tiroides",
-      "Sin radiación y sin dolor",
-      "Resultados explicados en el momento"
+      "Resultados explicados en el momento",
+      "Ultrasonido de embarazo y ecosonograma",
+      "Sin radiación y sin dolor"
     ],
     "featuresEn": [
-      "Pregnancy ultrasound and sonogram",
       "Pelvic, abdominal and thyroid",
-      "No radiation, no pain",
-      "Findings explained on the spot"
+      "Findings explained on the spot",
+      "Pregnancy ultrasound and sonogram",
+      "No radiation, no pain"
     ],
     "highlighted": false,
     "order": 19
@@ -877,16 +877,16 @@ export const SERVICES: Service[] = [
       "dot medical exam houston"
     ],
     "features": [
-      "Certificado médico DOT para su CDL",
       "Sin cita previa",
-      "Visión, audición y presión arterial",
-      "Orientación si una condición requiere papeles"
+      "Orientación si una condición requiere papeles",
+      "Certificado médico DOT para su CDL",
+      "Visión, audición y presión arterial"
     ],
     "featuresEn": [
-      "DOT medical certificate for your CDL",
       "Walk-in",
-      "Vision, hearing and blood pressure",
-      "Guidance when a condition needs paperwork"
+      "Guidance when a condition needs paperwork",
+      "DOT medical certificate for your CDL",
+      "Vision, hearing and blood pressure"
     ],
     "highlighted": true,
     "order": 20
@@ -919,16 +919,16 @@ export const SERVICES: Service[] = [
       "uscis authorized doctor houston"
     ],
     "features": [
-      "Médico autorizado por USCIS (Civil Surgeon)",
       "Vacunas requeridas aplicadas en el sitio",
-      "Prueba de tuberculosis incluida",
-      "Formulario entregado en sobre sellado"
+      "Formulario entregado en sobre sellado",
+      "Médico autorizado por USCIS (Civil Surgeon)",
+      "Prueba de tuberculosis incluida"
     ],
     "featuresEn": [
-      "USCIS-designated Civil Surgeon",
       "Required vaccines administered on site",
-      "Tuberculosis testing included",
-      "Form handed over in a sealed envelope"
+      "Form handed over in a sealed envelope",
+      "USCIS-designated Civil Surgeon",
+      "Tuberculosis testing included"
     ],
     "highlighted": false,
     "order": 21
@@ -959,16 +959,16 @@ export const SERVICES: Service[] = [
       "tdap vaccine houston"
     ],
     "features": [
-      "Influenza, cada temporada",
       "Toxoide tetánico Td/Tdap",
-      "Aplicación por personal médico",
-      "Válidas para trabajo y trámites"
+      "Válidas para trabajo y trámites",
+      "Influenza, cada temporada",
+      "Aplicación por personal médico"
     ],
     "featuresEn": [
-      "Influenza, every season",
       "Tetanus toxoid Td/Tdap",
-      "Administered by medical staff",
-      "Valid for work and filings"
+      "Valid for work and filings",
+      "Influenza, every season",
+      "Administered by medical staff"
     ],
     "highlighted": false,
     "order": 22
@@ -999,16 +999,16 @@ export const SERVICES: Service[] = [
       "vitamin drip houston"
     ],
     "features": [
-      "Aplicación por personal médico",
       "Valoración previa de si es adecuado",
-      "Sesión de 30 a 60 minutos",
-      "Recomendamos medir antes con análisis"
+      "Recomendamos medir antes con análisis",
+      "Aplicación por personal médico",
+      "Sesión de 30 a 60 minutos"
     ],
     "featuresEn": [
-      "Administered by medical staff",
       "Prior assessment of suitability",
-      "30 to 60 minute session",
-      "We recommend testing first"
+      "We recommend testing first",
+      "Administered by medical staff",
+      "30 to 60 minute session"
     ],
     "highlighted": false,
     "order": 23
@@ -1039,16 +1039,16 @@ export const SERVICES: Service[] = [
       "cut treatment houston"
     ],
     "features": [
-      "Anestesia local",
       "Material adecuado a cada zona",
-      "Retirada de puntos en la clínica",
-      "Refuerzo de tétanos si corresponde"
+      "Refuerzo de tétanos si corresponde",
+      "Anestesia local",
+      "Retirada de puntos en la clínica"
     ],
     "featuresEn": [
-      "Local anesthesia",
       "Suture material suited to each area",
-      "Stitch removal at the clinic",
-      "Tetanus booster when applicable"
+      "Tetanus booster when applicable",
+      "Local anesthesia",
+      "Stitch removal at the clinic"
     ],
     "highlighted": false,
     "order": 24
@@ -1079,16 +1079,16 @@ export const SERVICES: Service[] = [
       "wound cleaning houston"
     ],
     "features": [
-      "Limpieza y desinfección a fondo",
       "Valoración de suturas",
-      "Refuerzo de tétanos si corresponde",
-      "Atención especial en pacientes diabéticos"
+      "Atención especial en pacientes diabéticos",
+      "Limpieza y desinfección a fondo",
+      "Refuerzo de tétanos si corresponde"
     ],
     "featuresEn": [
-      "Thorough cleaning and disinfection",
       "Assessment for sutures",
-      "Tetanus booster when applicable",
-      "Extra attention for diabetic patients"
+      "Extra attention for diabetic patients",
+      "Thorough cleaning and disinfection",
+      "Tetanus booster when applicable"
     ],
     "highlighted": false,
     "order": 25
@@ -1119,16 +1119,16 @@ export const SERVICES: Service[] = [
       "lipoma removal houston"
     ],
     "features": [
-      "Anestesia local, en una visita",
       "Lipomas, quistes y verrugas",
-      "Precio explicado antes de empezar",
-      "Referencia si la lesión debe estudiarse"
+      "Referencia si la lesión debe estudiarse",
+      "Anestesia local, en una visita",
+      "Precio explicado antes de empezar"
     ],
     "featuresEn": [
-      "Local anesthesia, single visit",
       "Lipomas, cysts and warts",
-      "Price explained before starting",
-      "Referral if a lesion should be studied"
+      "Referral if a lesion should be studied",
+      "Local anesthesia, single visit",
+      "Price explained before starting"
     ],
     "highlighted": false,
     "order": 26
@@ -1159,16 +1159,16 @@ export const SERVICES: Service[] = [
       "boil treatment houston"
     ],
     "features": [
-      "Drenaje con anestesia local",
       "Resuelto en la misma visita",
-      "Limpieza y cuidados explicados",
-      "Revisión posterior si se deja mecha"
+      "Revisión posterior si se deja mecha",
+      "Drenaje con anestesia local",
+      "Limpieza y cuidados explicados"
     ],
     "featuresEn": [
-      "Drainage under local anesthesia",
       "Resolved in the same visit",
-      "Cleaning and aftercare explained",
-      "Follow-up if packing is left in"
+      "Follow-up if packing is left in",
+      "Drainage under local anesthesia",
+      "Cleaning and aftercare explained"
     ],
     "highlighted": false,
     "order": 27
@@ -1199,16 +1199,16 @@ export const SERVICES: Service[] = [
       "toenail doctor houston"
     ],
     "features": [
-      "Resuelto en una visita",
       "Anestesia local, alivio inmediato",
-      "Tratamiento de la matriz si se repite",
-      "Indicaciones para evitar recaídas"
+      "Indicaciones para evitar recaídas",
+      "Resuelto en una visita",
+      "Tratamiento de la matriz si se repite"
     ],
     "featuresEn": [
-      "Resolved in a single visit",
       "Local anesthesia, immediate relief",
-      "Matrix treatment if it recurs",
-      "Instructions to prevent relapse"
+      "Instructions to prevent relapse",
+      "Resolved in a single visit",
+      "Matrix treatment if it recurs"
     ],
     "highlighted": false,
     "order": 28
@@ -1239,16 +1239,16 @@ export const SERVICES: Service[] = [
       "same visit medication houston"
     ],
     "features": [
-      "Farmacia dentro de la clínica",
       "Compra los medicamentos que le recetó nuestro equipo médico",
-      "Dosis y horarios explicados en español",
-      "Revisión de interacciones"
+      "Revisión de interacciones",
+      "Farmacia dentro de la clínica",
+      "Dosis y horarios explicados en español"
     ],
     "featuresEn": [
-      "Pharmacy inside the clinic",
       "Buy the medicines our medical team prescribed",
-      "Dose and timing explained in your language",
-      "Interaction review"
+      "Interaction review",
+      "Pharmacy inside the clinic",
+      "Dose and timing explained in your language"
     ],
     "highlighted": false,
     "order": 29
