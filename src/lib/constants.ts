@@ -1291,9 +1291,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Complete General Checkup",
     price: "$99",
     blurb:
-      "Chequeo general completo con detección de diabetes y valor regular de $250, que incluye examen general de sangre, hemoglobina A1c, examen general de orina y consulta médica gratis.",
+      "Por $99 en lugar de los $250 habituales, en nuestra clínica de E Tidwell Rd le hacemos el examen general de sangre, la hemoglobina A1c para descartar diabetes y el examen general de orina. La consulta médica no se cobra.",
     blurbEn:
-      "A complete general checkup with diabetes screening and a regular value of $250, including a general blood test, hemoglobin A1c, a general urine test, and a free medical consultation.",
+      "For $99 instead of the usual $250, our E Tidwell Rd clinic runs your general blood test, a hemoglobin A1c to screen for diabetes and a general urine test. The medical consultation is not charged.",
     includes: [
       "Examen general de sangre",
       "Hemoglobina A1c (detección de diabetes)",
@@ -1318,9 +1318,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Complete Women's Checkup",
     price: "$179",
     blurb:
-      "¿Hace cuánto no revisas tu salud femenina? Chequeo completo de la mujer con ultrasonido pélvico, Papanicolaou, examen de orina y consulta médica gratis. Precio regular $300, ahora por solo $179.",
+      "Si hace tiempo que no se hace una revisión ginecológica, este paquete la pone al día en una visita: ultrasonido pélvico, Papanicolaou y examen de orina, con la consulta médica sin costo. Cuesta $179; su precio regular es de $300.",
     blurbEn:
-      "How long since your last women's health check? Complete women's checkup with pelvic ultrasound, Pap smear, urine test and a free medical consultation. Regular price $300, now only $179.",
+      "If it has been a while since your last gynecological check, this package catches you up in one visit: pelvic ultrasound, Pap smear and urine test, with the medical consultation at no cost. It is $179; the regular price is $300.",
     includes: [
       "Ultrasonido pélvico",
       "Papanicolaou",
@@ -1344,9 +1344,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Complete Checkup for Men",
     price: "$89",
     blurb:
-      "Examen completo para hombres que evalúa la salud urinaria, de próstata y los niveles de testosterona, con consulta médica incluida sin costo.",
+      "Tres revisiones para el hombre en una misma cita en Airline: orina, próstata y testosterona. El médico le explica los resultados en una consulta que no tiene costo.",
     blurbEn:
-      "A complete checkup for men that evaluates urinary health, prostate health, and testosterone levels, with a medical consultation included at no cost.",
+      "Three men's checks in a single appointment at Airline: urine, prostate and testosterone. The doctor walks you through the results in a consultation that is free of charge.",
     includes: [
       "Examen de orina",
       "Examen de próstata",
@@ -1371,9 +1371,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Complete Women's Checkup",
     price: "$79",
     blurb:
-      "Chequeo integral para la mujer que incluye examen de Papanicolaou, consulta ginecológica y orden de mamografía.",
+      "Papanicolaou, consulta ginecológica y la orden para su mamografía, todo por $79 en la clínica de E Tidwell Rd.",
     blurbEn:
-      "A comprehensive women's checkup that includes a Pap smear, a gynecological consultation, and a mammogram order.",
+      "A Pap smear, a gynecological consultation and the order for your mammogram, all for $79 at the E Tidwell Rd clinic.",
     includes: [
       "Examen de Papanicolaou",
       "Consulta ginecológica",
@@ -1396,9 +1396,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "General Blood Test + Vitamin B12",
     price: "$99",
     blurb:
-      "Examen general de sangre junto con una inyección de Vitamina B12 para apoyar tu energía y bienestar.",
+      "Le tomamos el examen general de sangre y, en la misma visita, le aplicamos una inyección de vitamina B12. Una opción práctica si se ha sentido con poca energía.",
     blurbEn:
-      "A general blood test together with a Vitamin B12 injection to support your energy and well-being.",
+      "We draw your general blood test and give you a vitamin B12 injection during the same visit. A practical option if you have been feeling low on energy.",
     includes: [
       "Examen general de sangre",
       "Inyección de Vitamina B12",
@@ -1420,9 +1420,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Women's Intimate Health",
     price: "$69",
     blurb:
-      "Evaluación para molestias íntimas como picazón, flujo o mal olor, con atención confidencial y personal femenino.",
+      "Picazón, flujo distinto o mal olor tienen revisión: aquí la atiende personal femenino y en privado, para evaluar la molestia con toda confidencialidad.",
     blurbEn:
-      "An evaluation for intimate discomfort such as itching, discharge, or odor, with confidential care and female staff.",
+      "Itching, unusual discharge or odor can be checked: female staff see you here in private, to evaluate the discomfort in full confidence.",
     includes: [
       "Cultivo íntimo",
       "Consulta médica",
@@ -1444,9 +1444,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Male Hormone Profile",
     price: "$200",
     blurb:
-      "Perfil hormonal para hombres que ayuda a evaluar señales como fatiga, cambios de ánimo, calidad del sueño, libido y composición corporal.",
+      "Cuando hay fatiga, cambios de humor, mal sueño, poca libido o cambios en el cuerpo, este perfil mide las hormonas del hombre para orientar la consulta.",
     blurbEn:
-      "A hormone profile for men that helps evaluate signs such as fatigue, mood changes, sleep quality, libido, and body composition.",
+      "When there is fatigue, mood swings, poor sleep, low libido or body changes, this profile measures a man's hormones to guide the visit.",
     includes: [
       "Evaluación de desequilibrios hormonales",
       "Revisión de fatiga y cansancio",
@@ -1470,9 +1470,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "Sexually Transmitted Disease Diagnosis",
     price: "$249",
     blurb:
-      "Diagnóstico completo para enfermedades de transmisión sexual, con evaluación médica y atención confidencial y profesional.",
+      "Pruebas para detectar enfermedades de transmisión sexual, con valoración médica. Todo se maneja con discreción en nuestra clínica del norte de Houston.",
     blurbEn:
-      "A complete diagnosis for sexually transmitted diseases, with a medical evaluation and confidential, professional care.",
+      "Testing to detect sexually transmitted diseases, with a medical assessment. Everything is handled discreetly at our north Houston clinic.",
     includes: [
       "Evaluación médica",
       "Pruebas de laboratorio",
@@ -1494,9 +1494,9 @@ export const PROMOTIONS: Promotion[] = [
     titleEn: "DOT Exam",
     price: null,
     blurb:
-      "Examen médico DOT para conductores comerciales: rápido, con certificación oficial y atención en español.",
+      "Para choferes con licencia comercial: hacemos el examen médico DOT en poco tiempo, le entregamos su certificación oficial y todo se le explica en español.",
     blurbEn:
-      "DOT medical exam for commercial drivers: fast, with official certification and service in Spanish.",
+      "For commercial license holders: we complete the DOT medical exam quickly, hand you the official certification and explain everything in Spanish.",
     includes: [
       "Examen rápido",
       "Certificación oficial",
