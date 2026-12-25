@@ -6,28 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 98 de 108 URLs del sitemap indexadas · 10 sin indexar (4 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos · 1 desconocida).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 98 de 108 URLs del sitemap indexadas · 10 sin indexar (4 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 108 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 108 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-25
-
-## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
-
 - [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+
+## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+
 - [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-24
 
