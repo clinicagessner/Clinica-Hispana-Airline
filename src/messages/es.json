@@ -250,7 +250,7 @@
   "promotions": {
     "eyebrow": "Promociones",
     "title": "Promociones y Paquetes de Salud",
-    "subtitle": "Paquetes médicos de Clínica Hispana Airline a precios accesibles. En E Tidwell Rd, Houston atendemos en español, sin cita ni seguro.",
+    "subtitle": "Las promociones de Clínica Hispana Airline reúnen consulta y estudios a un solo precio. Nos encuentra en E Tidwell Rd, al norte de Houston, sin cita, sin seguro y en español.",
     "viewAll": "Ver todas las promociones",
     "viewPromotion": "Ver promoción",
     "viewDetail": "Ver detalles",
@@ -270,15 +270,15 @@
     "reviewsSuffix": "+ reseñas en Google",
     "pageEyebrow": "Promociones",
     "pageTitle": "Promociones de Nuestra Clínica Hispana en Houston",
-    "pageSubtitle": "Paquetes a buen precio en Clínica Hispana Airline: en español, sin cita y sin seguro.",
+    "pageSubtitle": "Consulta y estudios a un solo precio en E Tidwell Rd, norte de Houston.",
     "faqTitle": "Preguntas frecuentes sobre las promociones",
     "faq": {
       "q1": "¿Hasta cuándo están disponibles las promociones?",
-      "a1": "Promociones por tiempo limitado en Clínica Hispana Airline. Confirme precio por teléfono antes de visitar E Tidwell Rd, Houston.",
+      "a1": "Son ofertas temporales y los cupos se acaban. Si una promoción tiene fecha final, aparece junto a ella; para las demás, llame a Airline y le confirmamos el precio del día.",
       "q2": "¿Necesito cita o seguro médico?",
-      "a2": "Sin seguro en Clínica Hispana Airline: pago directo. Sin cita en E Tidwell Rd, Houston, o agende si prefiere.",
+      "a2": "No hace falta ninguno. Puede llegar a E Tidwell Rd cuando le quede bien dentro del horario y pagar el paquete directamente; si quiere, también le apartamos una hora.",
       "q3": "¿Cómo reservo una promoción?",
-      "a3": "Llame a Clínica Hispana Airline, use el botón Cómo llegar hacia E Tidwell Rd, Houston o llene el formulario y le contactamos."
+      "a3": "Dígale a recepción el nombre del paquete al llegar. Si prefiere avisar antes, llámenos o escriba en el formulario de abajo, y con el botón Cómo llegar tiene la ruta a la clínica."
     },
     "formTitle": "¿Le interesa una promoción? Escríbanos",
     "formSubtitle": "Deje sus datos y Clínica Hispana Airline le llama para agendar.",
