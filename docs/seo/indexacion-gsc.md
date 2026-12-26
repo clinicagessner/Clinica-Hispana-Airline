@@ -12,13 +12,10 @@ Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairl
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
 
 - [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-24
-
-## Tanda 112 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
-
 - [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-26
@@ -27,6 +24,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-26
+
+## Tanda 112 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
+
 - [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-26
 
