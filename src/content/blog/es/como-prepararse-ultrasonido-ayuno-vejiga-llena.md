@@ -101,7 +101,7 @@ Venga con ropa cómoda y **de dos piezas** si puede: pantalón o falda con blusa
 
 Se acuesta en la camilla, se aplica un gel en la piel y se desliza el transductor por la zona. **No duele ni da calambres.** El gel está algo frío al principio. Con la vejiga llena, la presión del transductor sobre la panza puede resultar incómoda unos minutos, nada más. El estudio dura entre diez y veinte minutos, según lo que se revise, y al terminar se limpia el gel. Usa ondas de sonido, no radiación.
 
-Mientras se hace, le explicamos en español lo que se va viendo. Si aparece algo que necesita otro estudio o un especialista, se lo decimos y el equipo médico orienta la referencia.
+Mientras se hace, le explicamos en español lo que se va viendo. Si aparece algo que necesita otro estudio, se lo decimos y el equipo médico le explica el siguiente paso, con referencia al especialista cuando el resultado lo requiere.
 
 ## Cuándo no esperar al ultrasonido
 

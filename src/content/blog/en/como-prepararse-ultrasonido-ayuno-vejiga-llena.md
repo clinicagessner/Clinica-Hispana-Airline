@@ -101,7 +101,7 @@ Comfortable clothes, ideally **two pieces**: pants or a skirt with a top. That w
 
 You lie on the exam table, gel goes on your skin and the transducer glides over the area. **It does not hurt and causes no cramping.** The gel feels cool at first. With a full bladder, the transducer's pressure on your belly can be uncomfortable for a few minutes, and that's about it. The scan takes ten to twenty minutes depending on what's being checked, and the gel wipes right off. It uses sound waves, not radiation.
 
-While the transducer moves, someone talks you through the images in Spanish or English. If something turns up that calls for another test or a specialist, we tell you and the medical team helps direct the referral.
+While the transducer moves, someone talks you through the images in Spanish or English. If something turns up that calls for another test, we tell you and the medical team explains the next step, with a specialist referral when results call for it.
 
 ## When not to wait for an ultrasound
 
