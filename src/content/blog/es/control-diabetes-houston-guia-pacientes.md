@@ -54,10 +54,10 @@ Esto es lo que más se olvida:
 
 - **Pies.** Revisión de sensibilidad y de heridas. Una úlcera que empieza sin dolor, porque el nervio ya no avisa, es como acaban muchas amputaciones.
 - **Riñón.** Creatinina y proteína en orina. El riñón se daña en silencio durante años.
-- **Ojos.** Examen de retina con oftalmólogo. La retinopatía tampoco da síntomas al principio.
+- **Ojos.** Examen de retina. La retinopatía tampoco da síntomas al principio.
 - **Corazón.** Según su edad y factores de riesgo, un [electrocardiograma](/services/electrocardiograma).
 
-Lo de los ojos es con especialista: nosotros le decimos cuándo toca y orientamos la referencia.
+Del examen de retina nosotros le decimos cuándo toca, con referencia al especialista cuando el resultado lo requiere.
 
 ## La prediabetes se puede revertir
 

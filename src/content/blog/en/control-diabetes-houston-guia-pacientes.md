@@ -54,10 +54,10 @@ This is the part most often skipped:
 
 - **Feet.** Sensation and wound checks. An ulcer that starts painlessly, because the nerve no longer warns you, is how many amputations begin.
 - **Kidneys.** Creatinine and urine protein. Kidneys fail quietly over years.
-- **Eyes.** Retinal exam with an ophthalmologist. Retinopathy has no early symptoms either.
+- **Eyes.** Retinal exam. Retinopathy has no early symptoms either.
 - **Heart.** Depending on age and risk factors, an [EKG](/services/electrocardiograma).
 
-The eye exam is with a specialist: we tell you when it is due and help direct the referral.
+For the retinal exam we tell you when it is due, with a specialist referral when results call for it.
 
 ## Prediabetes can be reversed
 

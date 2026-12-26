@@ -21,7 +21,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿Qué revisiones anuales necesito además de los análisis?",
-        "answer": "Pies, riñón, ojos y, según su caso, corazón. Las de pies y riñón se las hacemos aquí; la de retina es con oftalmólogo y le decimos cuándo toca."
+        "answer": "Pies, riñón, ojos y, según su caso, corazón. Las de pies y riñón se las hacemos aquí; para la de retina le decimos cuándo toca y cómo hacerla."
       },
       {
         "question": "¿Puedo venir sin cita y sin seguro?",
@@ -39,7 +39,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "What yearly screening do I need besides lab work?",
-        "answer": "Feet, kidneys, eyes and, depending on your case, heart. We do the foot and kidney checks here; the retinal exam is with an ophthalmologist and we tell you when it is due."
+        "answer": "Feet, kidneys, eyes and, depending on your case, heart. We do the foot and kidney checks here; for the retinal exam we tell you when it is due and how to get it."
       },
       {
         "question": "Can I come in without an appointment or insurance?",
@@ -795,7 +795,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿Me quitan cualquier lunar o verruga?",
-        "answer": "Si el aspecto es el habitual, sí. Si la lesión tiene características que conviene estudiar, se lo decimos y orientamos la referencia en vez de quitarla sin más."
+        "answer": "Si el aspecto es el habitual, sí. Si la lesión tiene características que conviene estudiar, se lo decimos y el equipo médico le explica el siguiente paso en vez de quitarla sin más."
       }
     ],
     "faqsEn": [
@@ -809,7 +809,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "Will you remove any mole or wart?",
-        "answer": "If it looks typical, yes. If a lesion has features that should be studied, we tell you and help direct the referral instead of simply removing it."
+        "answer": "If it looks typical, yes. If a lesion has features that should be studied, we tell you and the medical team explains the next step instead of simply removing it."
       }
     ]
   },
