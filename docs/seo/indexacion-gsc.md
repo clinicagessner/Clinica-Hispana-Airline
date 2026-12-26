@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairl
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 109 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanaairline.com/  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-26
 
 ## Tanda 112 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
 
@@ -61,6 +61,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/examen-fisico-escolar  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/en/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-26
+
+## Tanda 148 — cambios del 2026-12-27 (devueltas por error de GSC el 26/12)
+
+- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-27
+- [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-27
 
 ## Tanda 144
 
