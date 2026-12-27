@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Phone, MapPin, Clock, Star, CheckCircle, ArrowRight, WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
@@ -44,7 +45,7 @@ export async function Hero() {
           {/* /en recibe búsquedas en español ("clinica hispana near me"): enlace visible a la versión en español */}
           {locale === "en" && (
             <p className="animate-hero-title mb-4">
-              <a
+              <Link
                 href="/"
                 hrefLang="es"
                 lang="es"
@@ -52,7 +53,7 @@ export async function Hero() {
               >
                 ¿Prefiere español? Ver la página en español
                 <ArrowRight className="size-4" weight="bold" />
-              </a>
+              </Link>
             </p>
           )}
 
