@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairl
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 112 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 27/12/2026
+## Tanda 112 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-25
 
 ## Tanda 119 — cambios del 2026-12-25 (metas completas)
 
@@ -58,6 +58,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-27
 - [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-27
 - [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-27
+
+## Tanda 153 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
+
+- [ ] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2026-12-28
 
 ## Tanda 149
 
