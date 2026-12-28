@@ -14,6 +14,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 119 — cambios del 2026-12-25 (metas completas)  📨 ENVIADA 28/12/2026
 
+- [ ] https://www.clinicahispanaairline.com/blog/diabetes-pies-herida-que-no-duele-invierno  — post nuevo 2026-12-28 (blog semanal)
+- [ ] https://www.clinicahispanaairline.com/en/blog/diabetes-pies-herida-que-no-duele-invierno  — post nuevo 2026-12-28 (blog semanal)
 - [ ] https://www.clinicahispanaairline.com/blog  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanaairline.com/blog/colesterol-ldl-hdl-trigliceridos-analisis  — cambiada 2026-12-25
@@ -22,9 +24,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/condiciones-cronicas  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-12-26
 - [ ] https://www.clinicahispanaairline.com/en/services/ultrasonido  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services/cirugias-menores  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-12-26
-
 ## Tanda 143 — cambios del 2026-12-26 (referencia al especialista con la fórmula de la red)
 
 - [ ] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-12-26
@@ -58,6 +57,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2026-12-28
+
+## Tanda 158 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanaairline.com/services/cirugias-menores  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-12-28
 
 ## Tanda 154
 
