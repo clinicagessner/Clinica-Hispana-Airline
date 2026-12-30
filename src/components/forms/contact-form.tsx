@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useForm, Controller, type FieldErrors, type Resolver } from "react-hook-form";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { CircleNotch, CheckCircle, XCircle } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -15,23 +15,31 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { type ContactFormData, serviceOptions, validateContactForm } from "@/lib/contact-form";
+import {
+  type ContactFormData,
+  type ContactFormLocale,
+  serviceOptions,
+  validateContactForm,
+} from "@/lib/contact-form";
 import { sendContactEmail } from "@/app/actions/send-contact-email";
 import { trackEvent } from "@/components/analytics/conversion-events";
 
 // Validación sin zod en el navegador (ver `lib/contact-form.ts`): zod y @hookform/resolvers
 // metían ~400 KB de JS en la home. El servidor sigue validando con zod.
-const contactResolver: Resolver<ContactFormData> = async (values) => {
-  const found = validateContactForm(values);
+const makeResolver = (locale: ContactFormLocale): Resolver<ContactFormData> => async (values) => {
+  const found = validateContactForm(values, locale);
   const fields = Object.keys(found) as (keyof ContactFormData)[];
   if (fields.length === 0) return { values, errors: {} };
   const errors: FieldErrors<ContactFormData> = {};
   for (const field of fields) errors[field] = { type: "validation", message: found[field] };
   return { values: {}, errors };
 };
+const resolvers = { es: makeResolver("es"), en: makeResolver("en") };
 
 export function ContactForm() {
   const t = useTranslations("contact.form");
+  // Solo cambia lo que se lee (opciones y avisos): el dato enviado es el mismo.
+  const isEn = useLocale() === "en";
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const {
@@ -41,7 +49,7 @@ export function ContactForm() {
     reset,
     formState: { errors },
   } = useForm<ContactFormData>({
-    resolver: contactResolver,
+    resolver: isEn ? resolvers.en : resolvers.es,
     defaultValues: {
       nombre: "",
       telefono: "",
@@ -151,7 +159,7 @@ export function ContactForm() {
               <SelectContent>
                 {serviceOptions.map((option) => (
                   <SelectItem key={option.value} value={option.value}>
-                    {option.label}
+                    {isEn ? option.labelEn : option.label}
                   </SelectItem>
                 ))}
               </SelectContent>
