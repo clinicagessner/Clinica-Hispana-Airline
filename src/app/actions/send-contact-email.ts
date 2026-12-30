@@ -6,6 +6,26 @@ import { SERVICES, SITE_CONFIG, CONTACT_INFO } from "@/lib/constants";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
+// Sin www: los registros DNS de Resend (resend._domainkey y send) están en
+// clinicahispanaairline.com, y Resend exige que el dominio del remitente
+// coincida con uno verificado.
+const SENDER_DOMAIN = new URL(SITE_CONFIG.baseUrl).hostname.replace(/^www\./, "");
+
+const SEND_FAILED = { success: false, error: "Error al enviar el correo" };
+
+// Solo el nombre y el mensaje del error: nunca los datos de la persona.
+function logSendFailure(context: string, error: unknown) {
+  const { name, message } =
+    error && typeof error === "object"
+      ? (error as { name?: unknown; message?: unknown })
+      : { name: undefined, message: undefined };
+  console.error(
+    `${context}: ${typeof name === "string" ? name : "Error"}: ${
+      typeof message === "string" ? message : "sin mensaje"
+    }`
+  );
+}
+
 export async function sendContactEmail(data: ContactFormData) {
   // Validate on server
   const result = contactFormSchema.safeParse(data);
@@ -20,8 +40,11 @@ export async function sendContactEmail(data: ContactFormData) {
     SERVICES.find((s) => s.id === servicio)?.title || servicio;
 
   try {
-    await resend.emails.send({
-      from: `Formulario Web <noreply@${new URL(SITE_CONFIG.baseUrl).hostname}>`,
+    // Resend no lanza cuando rechaza un envío (clave ausente, dominio sin
+    // verificar): devuelve `{ data: null, error }`. Sin mirar `error`, la
+    // persona veía «mensaje enviado» y el correo no llegaba a nadie.
+    const { error: sendError } = await resend.emails.send({
+      from: `Formulario Web <noreply@${SENDER_DOMAIN}>`,
       to: [CONTACT_INFO.email],
       replyTo: email || undefined,
       subject: `Nuevo contacto: ${nombre} - ${serviceName}`,
@@ -96,9 +119,14 @@ export async function sendContactEmail(data: ContactFormData) {
       `,
     });
 
+    if (sendError) {
+      logSendFailure("Resend rechazó el envío", sendError);
+      return SEND_FAILED;
+    }
+
     return { success: true };
   } catch (error) {
-    console.error("Error sending email:", error);
-    return { success: false, error: "Error al enviar el correo" };
+    logSendFailure("Error al enviar el correo", error);
+    return SEND_FAILED;
   }
 }
