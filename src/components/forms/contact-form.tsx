@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useForm, type FieldErrors, type Resolver } from "react-hook-form";
+import { useForm, Controller, type FieldErrors, type Resolver } from "react-hook-form";
 import { useTranslations } from "next-intl";
 import { CircleNotch, CheckCircle, XCircle } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
@@ -37,7 +37,7 @@ export function ContactForm() {
   const {
     register,
     handleSubmit,
-    setValue,
+    control,
     reset,
     formState: { errors },
   } = useForm<ContactFormData>({
@@ -134,22 +134,30 @@ export function ContactForm() {
         <Label htmlFor="servicio">
           {t("service")} <span className="text-destructive">*</span>
         </Label>
-        <Select onValueChange={(value: string) => setValue("servicio", value)}>
-          <SelectTrigger
-            id="servicio"
-            aria-invalid={!!errors.servicio}
-            className={errors.servicio ? "border-destructive" : ""}
-          >
-            <SelectValue placeholder={t("servicePlaceholder")} />
-          </SelectTrigger>
-          <SelectContent>
-            {serviceOptions.map((option) => (
-              <SelectItem key={option.value} value={option.value}>
-                {option.label}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
+        {/* Controlado por el formulario: sin `value`, reset() vaciaba el dato
+            pero el desplegable seguía mostrando el servicio ya enviado. */}
+        <Controller
+          control={control}
+          name="servicio"
+          render={({ field }) => (
+            <Select value={field.value} onValueChange={field.onChange}>
+              <SelectTrigger
+                id="servicio"
+                aria-invalid={!!errors.servicio}
+                className={errors.servicio ? "border-destructive" : ""}
+              >
+                <SelectValue placeholder={t("servicePlaceholder")} />
+              </SelectTrigger>
+              <SelectContent>
+                {serviceOptions.map((option) => (
+                  <SelectItem key={option.value} value={option.value}>
+                    {option.label}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          )}
+        />
         {errors.servicio && (
           <p className="text-sm text-destructive">{errors.servicio.message}</p>
         )}
