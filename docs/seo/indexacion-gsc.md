@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 143 — cambios del 2026-12-26 (referencia al especialista con la fórmula de la red)  📨 ENVIADA 30/12/2026
+## Tanda 143 — cambios del 2026-12-26 (referencia al especialista con la fórmula de la red)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/services/examen-fisico-escolar  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/en/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanaairline.com/  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/examen-fisico-escolar  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-27
 
 ## Tanda 148 — cambios del 2026-12-27 (devueltas por error de GSC el 26/12)
 
