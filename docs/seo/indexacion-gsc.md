@@ -6,41 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanaairline.com/`, cuenta **clinicahispanaairline@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-30; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 98 de 110 URLs del sitemap indexadas · 12 sin indexar (4 rastreada sin indexar · 4 descubierta sin indexar · 2 sin datos · 1 otra · 1 desconocida).
+**Estado (actualizado 2026-12-31; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 98 de 110 URLs del sitemap indexadas · 12 sin indexar (4 rastreada sin indexar · 4 descubierta sin indexar · 2 sin datos · 1 otra · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 37 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 143 — cambios del 2026-12-26 (referencia al especialista con la fórmula de la red)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
-
-- [x] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-12-26
-- [x] https://www.clinicahispanaairline.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-26
-- [x] https://www.clinicahispanaairline.com/services/examen-fisico-escolar  — cambiada 2026-12-26
-- [x] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-26
-- [x] https://www.clinicahispanaairline.com/en/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-26
-- [x] https://www.clinicahispanaairline.com/  — cambiada 2026-12-27
-- [x] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
-- [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-27
-- [x] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
-- [x] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-27
-
-## Tanda 148 — cambios del 2026-12-27 (devueltas por error de GSC el 26/12)
+## Tanda 148 — cambios del 2026-12-27 (devueltas por error de GSC el 26/12)  📨 ENVIADA 31/12/2026
 
 - [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-27
 - [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-27
 - [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-27
 - [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-27
 - [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-27
-
-## Tanda 153 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
-
 - [ ] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-28
+
+## Tanda 153 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
+
 - [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-28
@@ -454,3 +441,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanaairline.com/services/condiciones-cronicas  — cambiada 2026-12-26
 - [x] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-12-26
 - [x] https://www.clinicahispanaairline.com/en/services/ultrasonido  — cambiada 2026-12-26
+
+## Tanda 143 — cambios del 2026-12-26 (referencia al especialista con la fórmula de la red)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
+
+- [x] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/services/examen-fisico-escolar  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/en/blog/como-prepararse-ultrasonido-ayuno-vejiga-llena  — cambiada 2026-12-26
+- [x] https://www.clinicahispanaairline.com/  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en/promociones  — cambiada 2026-12-27
