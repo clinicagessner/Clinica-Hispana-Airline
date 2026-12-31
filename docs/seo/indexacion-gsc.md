@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 148 — cambios del 2026-12-27 (devueltas por error de GSC el 26/12)  📨 ENVIADA 31/12/2026
+## Tanda 148 — cambios del 2026-12-27 (devueltas por error de GSC el 26/12)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/promociones  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-27
+- [x] https://www.clinicahispanaairline.com/en/services  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-28
 
 ## Tanda 153 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
 
