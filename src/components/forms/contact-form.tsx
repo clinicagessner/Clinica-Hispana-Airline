@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm, Controller, type FieldErrors, type Resolver } from "react-hook-form";
 import { useLocale, useTranslations } from "next-intl";
 import { CircleNotch, CheckCircle, XCircle } from "@phosphor-icons/react/dist/ssr";
@@ -59,6 +59,14 @@ export function ContactForm() {
     },
   });
 
+  // Un único temporizador para los avisos: se cancela al cambiar de estado (otro
+  // envío) y al desmontar, así el de un aviso viejo no borra el siguiente.
+  useEffect(() => {
+    if (status !== "success" && status !== "error") return;
+    const id = setTimeout(() => setStatus("idle"), 5000);
+    return () => clearTimeout(id);
+  }, [status]);
+
   const onSubmit = async (data: ContactFormData) => {
     setStatus("loading");
     try {
@@ -67,14 +75,11 @@ export function ContactForm() {
         trackEvent("formulario", { form: "contacto", page_path: window.location.pathname });
         setStatus("success");
         reset();
-        setTimeout(() => setStatus("idle"), 5000);
       } else {
         setStatus("error");
-        setTimeout(() => setStatus("idle"), 5000);
       }
     } catch {
       setStatus("error");
-      setTimeout(() => setStatus("idle"), 5000);
     }
   };
 
