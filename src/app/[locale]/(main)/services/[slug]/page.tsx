@@ -433,6 +433,14 @@ export default async function ServicePage({ params }: Props) {
   );
 }
 
+// Convierte las **negritas** de un párrafo o elemento de lista en <strong>.
+// Con un grupo de captura, split() deja en las posiciones impares el texto en negrita.
+function renderBold(text: string) {
+  return text
+    .split(/\*\*([\s\S]+?)\*\*/)
+    .map((part, i) => (i % 2 === 1 ? <strong key={i}>{part}</strong> : part));
+}
+
 function ServiceContent({ content }: { content: string }) {
   const sections = content.split("\n\n");
 
@@ -460,13 +468,13 @@ function ServiceContent({ content }: { content: string }) {
                   {listItems.map((item, j) => (
                     <li key={j} className="flex items-start gap-2.5 text-slate-600">
                       <CheckCircle className="size-4 text-red-primary shrink-0 mt-1" weight="fill" />
-                      <span className="text-sm md:text-base">{item}</span>
+                      <span className="text-sm md:text-base">{renderBold(item)}</span>
                     </li>
                   ))}
                 </ul>
               )}
               {paragraphs.map((p, j) => (
-                <p key={j} className="text-slate-600 leading-relaxed mt-2 ml-4 text-sm md:text-base">{p}</p>
+                <p key={j} className="text-slate-600 leading-relaxed mt-2 ml-4 text-sm md:text-base">{renderBold(p)}</p>
               ))}
             </div>
           );
@@ -476,7 +484,7 @@ function ServiceContent({ content }: { content: string }) {
         if (trimmed) {
           return (
             <p key={i} className="text-slate-600 leading-relaxed text-sm md:text-base">
-              {trimmed}
+              {renderBold(trimmed)}
             </p>
           );
         }
