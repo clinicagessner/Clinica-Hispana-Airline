@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 153 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 01/01/2027
+## Tanda 153 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
 
-- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/services/cirugias-menores  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanaairline.com/en/blog/diabetes-pies-herida-que-no-duele-invierno  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-29
+- [x] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/services/cirugias-menores  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/en/services/cirugias-menores  — cambiada 2026-12-28
+- [x] https://www.clinicahispanaairline.com/en/blog/diabetes-pies-herida-que-no-duele-invierno  — cambiada 2026-12-29
+- [x] https://www.clinicahispanaairline.com/en/services/condiciones-cronicas  — cambiada 2026-12-29
+- [x] https://www.clinicahispanaairline.com/en/services/examenes-inmigracion  — cambiada 2026-12-29
 
 ## Tanda 159 — cambios del 2026-12-29 (devueltas por error de GSC el 28/12)
 
@@ -88,6 +88,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanaairline.com/en/services/farmacia  — cambiada 2026-12-31
+
+## Tanda 171 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
+
+- [ ] https://www.clinicahispanaairline.com/services/cirugias-menores  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanaairline.com/services/examenes-inmigracion  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanaairline.com/services/examenes-sangre  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanaairline.com/services/prueba-embarazo  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanaairline.com/services/prueba-strep  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanaairline.com/services/ultrasonido  — cambiada 2027-01-02
 
 ## Tanda 170
 
