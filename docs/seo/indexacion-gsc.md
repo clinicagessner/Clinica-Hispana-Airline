@@ -47,54 +47,84 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanaairline.com/en/services/ultrasonido  — cambiada 2026-12-29
 - [ ] https://www.clinicahispanaairline.com/services/condiciones-cronicas  — cambiada 2026-12-29
 
+## Tanda 164 — cambios del 2026-12-31 (negritas de las páginas de servicio)
+
+- [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/alergias  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/alergias  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/enfermedades-respiratorias  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/examen-fisico-escolar  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/examen-fisico-escolar  — cambiada 2026-12-31
+
+## Tanda 165 — cambios del 2026-12-31 (negritas de las páginas de servicio)
+
+- [ ] https://www.clinicahispanaairline.com/services/ginecologia  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/ginecologia  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/prueba-embarazo  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/anticonceptivos  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/anticonceptivos  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/extraccion-implantes  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/salud-hombre  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/salud-hombre  — cambiada 2026-12-31
+
+## Tanda 166 — cambios del 2026-12-31 (negritas de las páginas de servicio)
+
+- [ ] https://www.clinicahispanaairline.com/en/services/examenes-sangre  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/examen-heces  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/examen-heces  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/prueba-strep  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/prueba-tuberculosis  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/prueba-tuberculosis  — cambiada 2026-12-31
+
+## Tanda 167 — cambios del 2026-12-31 (negritas de las páginas de servicio)
+
+- [ ] https://www.clinicahispanaairline.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/examen-alcohol-drogas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/electrocardiograma  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/electrocardiograma  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/examen-dot  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/examen-dot  — cambiada 2026-12-31
+
+## Tanda 168 — cambios del 2026-12-31 (negritas de las páginas de servicio)
+
+- [ ] https://www.clinicahispanaairline.com/services/vacunas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/vacunas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/sueros-vitaminados  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/sueros-vitaminados  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/suturas-heridas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/suturas-heridas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/curacion-heridas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/curacion-heridas  — cambiada 2026-12-31
+
+## Tanda 169 — cambios del 2026-12-31 (negritas de las páginas de servicio)
+
+- [ ] https://www.clinicahispanaairline.com/services/drenaje-abscesos  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/drenaje-abscesos  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/unas-encarnadas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanaairline.com/en/services/farmacia  — cambiada 2026-12-31
+
 ## Tanda 160
 
-- [ ] https://www.clinicahispanaairline.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-11-06 · 305 impr.
-- [ ] https://www.clinicahispanaairline.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-11-03 · 138 impr.
-- [ ] https://www.clinicahispanaairline.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-01 · indexada · pedida 2026-11-14 · 135 impr.
-- [ ] https://www.clinicahispanaairline.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-10-06 · 109 impr.
-- [ ] https://www.clinicahispanaairline.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-10-06 · 94 impr.
-- [ ] https://www.clinicahispanaairline.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-10-06 · 52 impr.
 - [ ] https://www.clinicahispanaairline.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-26 · rastreada 2026-10-11 · indexada · pedida 2026-10-11 · 49 impr.
-- [ ] https://www.clinicahispanaairline.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-12-10 · 39 impr.
-- [ ] https://www.clinicahispanaairline.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-08-17 · rastreada sin indexar · pedida 2026-10-11 · 23 impr.
-- [ ] https://www.clinicahispanaairline.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-12-10 · 15 impr.
 
 ## Tanda 161
 
-- [ ] https://www.clinicahispanaairline.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-10-13 · 13 impr.
-- [ ] https://www.clinicahispanaairline.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
-- [ ] https://www.clinicahispanaairline.com/services/farmacia  — cambiada 2026-12-25 · desconocida · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-13 · 60 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-11-26 · 55 impr.
 - [ ] https://www.clinicahispanaairline.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-26 · rastreada 2026-12-02 · indexada · 29 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-29 · indexada · 28 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-10 · 14 impr.
 
 ## Tanda 162
 
-- [ ] https://www.clinicahispanaairline.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · 14 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-09-28 · indexada · pedida 2026-11-26 · 13 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 11 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-11-30 · indexada · pedida 2026-11-06 · 9 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · 8 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-21 · indexada · pedida 2026-12-10 · 8 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-30 · indexada · pedida 2026-11-03 · 6 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · 5 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-08-21 · indexada · 5 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · 4 impr.
 
 ## Tanda 163
 
-- [ ] https://www.clinicahispanaairline.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-22 · indexada · pedida 2026-11-14 · 4 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-10-25 · 3 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · 2 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · 1 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-09-06 · rastreada sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanaairline.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-08-21 · indexada · 0 impr.
 
 ## Historial (tandas pedidas)
 
